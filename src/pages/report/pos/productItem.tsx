@@ -62,6 +62,7 @@ export function ProductItemReport({
           ? { outlet_id: outletId, periode: dayjs().format("YYYY-MM") }
           : { outlet_type_id: outletTypeId },
         lockedFilter: lockOutlet ? { outlet_id: outletId } : undefined,
+        lockOutlet,
       }),
     [lockOutlet, outletId, outletTypeId],
   );

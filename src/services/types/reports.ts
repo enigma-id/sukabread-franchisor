@@ -54,6 +54,21 @@ export interface ProductSalesRow {
   total_nett: number;
 }
 
+// Product Item (Penjualan Menu) — rekap per menu (per outlet & tanggal).
+export interface ProductItemRow {
+  date: string;
+  outlet: string;
+  menu: string;
+  category: string;
+  paid_qty: number;
+  outstanding_qty: number;
+  total_qty: number;
+  unit_nett: number;
+  paid_nett: number;
+  outstanding_nett: number;
+  total_nett: number;
+}
+
 // Outlet Maps
 export interface OutletMapHistory {
   latitude: number;

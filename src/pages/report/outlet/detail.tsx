@@ -6,7 +6,6 @@ import { Loading } from "@/components/ui";
 import { useReport } from "@/services/report/hooks";
 import OutletSummaryCards from "./components/OutletSummaryCards";
 import SessionTab from "./tabs/SessionTab";
-import { ProductSalesReport } from "@/pages/report/pos/productSales";
 import { ProductItemReport } from "@/pages/report/pos/productItem";
 import { OutstandingReport } from "@/pages/report/pos/outstanding";
 import { CancelledProductSalesReport } from "@/pages/report/pos/cancelledProductSales";
@@ -24,7 +23,6 @@ const TABS_OUTLET: OutletTab[] = [
   { key: "outstanding", label: "Outstanding" },
   { key: "settlement", label: "Settlement" },
   { key: "membership-settlement", label: "Settlement Membership" },
-  { key: "product-sales", label: "Penjualan Produk" },
   { key: "product-item", label: "Penjualan Menu" },
   { key: "cancelled", label: "Transaksi Dibatalkan" },
   { key: "saldo-log", label: "Mutasi Saldo" },
@@ -36,7 +34,6 @@ const TABS_MITRA: OutletTab[] = [
   { key: "session", label: "Sesi" },
   { key: "settlement", label: "Settlement" },
   { key: "membership-settlement", label: "Settlement Membership" },
-  { key: "product-sales", label: "Penjualan Produk" },
   { key: "product-item", label: "Penjualan Menu" },
   { key: "outlet-maps", label: "Peta Outlet" },
 ];
@@ -137,9 +134,6 @@ export default function OutletReportDetailPage() {
                 )}
                 {activeTab === "membership-settlement" && (
                   <MembershipSettlementReport outletId={outletId} />
-                )}
-                {activeTab === "product-sales" && (
-                  <ProductSalesReport outletId={outletId} />
                 )}
                 {activeTab === "product-item" && (
                   <ProductItemReport outletId={outletId} />
